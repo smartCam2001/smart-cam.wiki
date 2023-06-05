@@ -1,0 +1,1 @@
+This system helps blind people describe the world around them like
